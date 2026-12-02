@@ -53,3 +53,18 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Secrets and keys (see docs/threat-model.md)
+.env
+*.pem
+*.key
+*.crt
+certs/
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+# ESP-IDF build output
+build/
+sdkconfig.old
