@@ -68,3 +68,14 @@ certs/
 # ESP-IDF build output
 build/
 sdkconfig.old
+
+# More secret formats and editor copies (see docs/threat-model.md)
+.env.*
+!.env.example
+*.save
+*.p12
+*.pfx
+*.der
+# ESP-IDF: local config can hold Wi-Fi credentials; commit sdkconfig.defaults instead
+sdkconfig
+managed_components/
